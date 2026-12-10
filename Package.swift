@@ -2,10 +2,10 @@
 
 import PackageDescription
 
-let designSystemVersionRange: Range<Version> = "1.0.4"..<"2.0.0"
-let banubaUtilsVersion: Version = "1.55.2"
-let banubaCoreVersion: Version = "1.55.2"
-let banubaLicenseServicingVersion: Version = "1.55.2"
+let designSystemVersionRange: Range<Version> = "1.0.5"..<"2.0.0"
+let banubaUtilsVersion: Version = "1.55.3"
+let banubaCoreVersion: Version = "1.55.3"
+let banubaLicenseServicingVersion: Version = "1.55.3"
 
 let package = Package(
   name: "BanubaGenAIVideos",
@@ -45,8 +45,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "BanubaGenAIVideos",
-      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaGenAIVideos/1.55.2/BanubaGenAIVideos-1.55.2.xcframework.zip",
-      checksum: "c07acd87c30141397c1a52487285068439e82d5caa8168e8b17ba122584d8c8d"
+      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaGenAIVideos/1.55.3/BanubaGenAIVideos-1.55.3.xcframework.zip",
+      checksum: "99287c6753da4f3d3c156d0ac38341e790e7acfe485794870173bd1d4eb4992d"
     )
   ]
 )
