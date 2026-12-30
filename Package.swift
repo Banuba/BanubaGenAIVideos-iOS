@@ -3,9 +3,9 @@
 import PackageDescription
 
 let designSystemVersionRange: Range<Version> = "1.0.5"..<"2.0.0"
-let banubaUtilsVersion: Version = "1.55.3"
-let banubaCoreVersion: Version = "1.55.3"
-let banubaLicenseServicingVersion: Version = "1.55.3"
+let banubaUtilsVersion: Version = "1.55.4"
+let banubaCoreVersion: Version = "1.55.4"
+let banubaLicenseServicingVersion: Version = "1.55.4"
 
 let package = Package(
   name: "BanubaGenAIVideos",
@@ -45,8 +45,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "BanubaGenAIVideos",
-      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaGenAIVideos/1.55.3/BanubaGenAIVideos-1.55.3.xcframework.zip",
-      checksum: "99287c6753da4f3d3c156d0ac38341e790e7acfe485794870173bd1d4eb4992d"
+      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaGenAIVideos/1.55.4/BanubaGenAIVideos-1.55.4.xcframework.zip",
+      checksum: "79f7df3543ba91cfec3d1f8aa013e6e1830de46bdca9796b5a827b9721f7631c"
     )
   ]
 )
